@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1020 397" role="img" aria-labelledby="title desc">
+<title id="title">Jorge Alencar — Founder and Technology Builder</title><desc id="desc">Building intelligent systems. Artificial intelligence, automation and DevOps.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101317"/><stop offset="1" stop-color="#172a36"/></linearGradient><linearGradient id="accent"><stop stop-color="#37e3b4"/><stop offset="1" stop-color="#4ba6ff"/></linearGradient></defs>
+<rect width="1020" height="397" rx="12" fill="url(#bg)"/>
+<g fill="none" stroke="#749aa8" stroke-width="1" opacity=".22"><circle cx="879" cy="202" r="60"/><circle cx="879" cy="202" r="88"/><circle cx="879" cy="202" r="116"/><circle cx="879" cy="202" r="144"/><circle cx="879" cy="202" r="172"/><circle cx="879" cy="202" r="200"/><circle cx="879" cy="202" r="228"/><circle cx="879" cy="202" r="256"/></g>
+<path d="M728 108 L858 44 L951 150 L892 278 L730 250 Z M728 108 L892 278 M858 44 L730 250 M951 150 L730 250 M728 108 L951 150" stroke="#5ce3c8" stroke-width="1.2" opacity=".55" fill="none"/>
+<g fill="#68e8cd"><circle cx="728" cy="108" r="6"/><circle cx="858" cy="44" r="6"/><circle cx="951" cy="150" r="6"/><circle cx="892" cy="278" r="6"/><circle cx="730" cy="250" r="6"/></g>
+<g font-family="Arial,Helvetica,sans-serif"><rect x="48" y="36" width="6" height="25" fill="#37e3b4"/><text x="68" y="55" fill="#d1d9df" font-size="19" font-weight="600" letter-spacing="3">AUTOMATIZOU</text>
+<text x="48" y="111" fill="#8da4b4" font-size="15" letter-spacing="4">FOUNDER / TECHNOLOGY BUILDER</text>
+<text x="43" y="180" fill="#ffffff" font-size="69" font-weight="bold" letter-spacing="-2">Jorge Alencar.</text>
+<text x="48" y="227" fill="#65e3c5" font-size="29">Building intelligent systems.</text>
+<text x="48" y="261" fill="#a6b6c3" font-size="19">Connecting technology, business and innovation.</text>
+<path d="M48 295 H635" stroke="#53616d"/>
+<text x="48" y="331" fill="#e0e6eb" font-size="16" letter-spacing="1.4">ARTIFICIAL INTELLIGENCE · AUTOMATION · DEVOPS</text>
+<text x="48" y="369" fill="#8da4b4" font-size="14" letter-spacing="2">BRAZIL / GLOBAL MINDSET</text></g><rect y="391" width="1020" height="6" fill="url(#accent)"/></svg>
