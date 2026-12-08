@@ -1,125 +1,110 @@
-![Jorge Alencar — Founder and Technology Builder](assets/banner.svg)
+<p align="center">
+  <img src="assets/banner.svg" alt="Jorge Alencar — Founder and Technology Builder" width="100%">
+</p>
 
-<sub>01 / INTRODUCTION</sub>
+## I build the software my own businesses run on.
 
-## Beyond code. Building solutions.
+I'm an operator first and a developer second. Since 2019 I've co-run **DPS Química**, a B2B distributor of cosmetic raw materials in São Paulo with 100+ active business clients, where I own operations, logistics, finance, purchasing and technology.
 
-I'm a technology entrepreneur and developer working at the intersection of artificial intelligence, software development, automation and business operations.
+Every system below started as a real problem inside that company. When off-the-shelf tools didn't fit, I built my own. Today I package what works into products under **Automatizou**, my AI and automation company.
 
-As the founder of Automatizou, I focus on building intelligent systems that transform complex business processes into efficient digital solutions.
-
-My background in procurement, supply chain, logistics and business management gives me a practical perspective on technology: understanding the problem before engineering the solution.
-
----
-
-<sub>02 / ENGINEERING FOCUS</sub>
-
-## What I build
-
-| Focus | Applications |
-| --- | --- |
-| Artificial Intelligence | LLM integrations, intelligent agents and retrieval-augmented generation (RAG) |
-| Intelligent Automation | Business process orchestration and automated workflows |
-| Software Architecture | Modular applications, APIs and system integrations |
-| DevOps & Infrastructure | Containerization, deployment and infrastructure management |
-| Data & Backend | Relational databases, data processing and backend services |
-| SaaS & Product Development | Technology products designed around real business needs |
+**What that means in practice:** I don't start from the tech. I start from the purchase order, the invoice, the compliance form or the customer conversation, and build backwards.
 
 ---
 
-<sub>03 / TECHNOLOGY ECOSYSTEM</sub>
+## Selected work
 
-## Tools I build with
+### 🛒 Automatizou Compras · AI procurement platform
+**Live:** [compras.automatizou.com.br](https://compras.automatizou.com.br)
 
-**Programming & Development**
+Purchasing teams lose hours chasing quotes over WhatsApp and email, comparing prices in spreadsheets and catching invoice errors too late.
 
-Python · TypeScript · JavaScript · SQL · Bash
+- Centralizes supplier quotations and compares them side by side
+- Turns the winning quote into a purchase order
+- Flags invoice divergences (price, quantity, product, delivery date) against what was ordered
+- Built for two users: the buyer who runs the process and the director who approves it
 
-**AI Models & Agentic Engineering**
-
-OpenAI · ChatGPT · Codex · Claude · Claude Code · Google Gemini · Hermes Agent · RAG · LLM integrations
-
-**Backend & Database**
-
-PostgreSQL · Supabase · Redis · Deno · REST APIs · Webhooks
-
-**DevOps & Infrastructure**
-
-Docker · Linux · Git · GitHub · Cloudflare · Hetzner
-
-**Automation & Communication**
-
-n8n · Chatwoot · WhatsApp integrations · SMTP
-
-I use AI-assisted engineering and multiple model ecosystems to accelerate development, explore architectures and integrate intelligent capabilities into practical applications.
+`Laravel` · `PHP` · `Docker` · `LLMs`
 
 ---
 
-<sub>04 / ENGINEERING PORTFOLIO</sub>
+### 🧪 Pasta Preta · Regulatory dossier automation (ANVISA)
+Before a cosmetic product can be sold in Brazil, a chemist builds a notification dossier: formulation sheet (INCI names, suppliers, percentages), fragrance allergen calculations, label content and precautions. It's done by hand and takes **4–5 hours per product variant**.
 
-## Selected projects
+- Generates a complete Grade 1 cosmetic dossier in **~40 minutes**
+- Calculates fragrance allergen percentages from each raw material
+- Built on ANVISA resolutions (RDCs); the responsible chemist reviews and approves
+- Validated with contract manufacturers and consultants who produce dossiers at volume
 
-### AI Procurement Platform
-An intelligent purchasing platform designed to automate supplier communication, quotation analysis, document processing and procurement decisions.
-
-`AI Agents` · `TypeScript` · `PostgreSQL` · `APIs`
-
-### Automatizou
-AI-powered SaaS solutions focused on intelligent agents, business process automation and operational efficiency.
-
-`LLMs` · `Automation` · `Integrations` · `SaaS`
-
-### Regulatory Document Intelligence
-AI-assisted document generation and regulatory workflow automation for the cosmetics industry.
-
-`Document Processing` · `AI` · `Business Automation`
-
-### Supply Chain Solutions
-Digital systems focused on logistics, procurement, supplier management and operational intelligence.
-
-`Supply Chain` · `Data` · `Process Engineering`
-
-Project descriptions reflect ongoing product development; proprietary implementations and business data remain private.
+`AI` · `Document processing` · `Regulatory rules engine`
 
 ---
 
-<sub>05 / ENGINEERING PHILOSOPHY</sub>
+### 💬 Maria · WhatsApp AI sales agent (SDR)
+An AI sales development rep that qualifies B2B leads on WhatsApp and follows up without human input.
 
-## How I approach problems
+- Filters leads by company registration (CNPJ) and industry code (CNAE) using deterministic rules, not just the LLM
+- Keeps conversation state per contact in Redis
+- Automatic follow-up engine within a 24-hour window
+- Modular multi-profile architecture: one core, multiple agents (sales, salon, executive assistant)
+- Hardened over **29+ production iterations**
 
-![Understand, Architect, Build, Validate, Scale](assets/engineering-workflow.svg)
-
-Understand the business problem, design around constraints, build and integrate, validate outcomes, and improve reliability as the system grows.
-
----
-
-<sub>06 / CONTINUOUS DEVELOPMENT</sub>
-
-## Always evolving
-
-Currently expanding my technical expertise in:
-
-- Advanced Python and backend engineering
-- Software architecture and system design
-- Cloud infrastructure and Infrastructure as Code
-- CI/CD and automated testing
-- Agentic AI and multi-agent architectures
-- Distributed systems and scalability
-
-**Higher Technology Degree in DevOps** — in progress, expected graduation 2027.
+`n8n` · `WhatsApp API (uazapi)` · `Redis` · `Google Gemini`
 
 ---
 
-<sub>07 / PROFESSIONAL CONNECTIONS</sub>
+### 📦 Chemical Industry· Internal operating system
+The internal tools that run a real distribution business day to day:
 
-## Let's build something meaningful.
+- **Pricing engine** for **2,835 SKUs**, using Brazil's "Lucro Presumido" tax model (ICMS, PIS, COFINS, IRPJ, CSLL)
+- **Purchasing and inventory** management
+- **Label generation** for fractionated products
+- **B2B e-commerce** storefront
+- **AI technical assistant** that answers customer questions about raw materials
 
-Open to international opportunities, technology partnerships and engineering collaborations.
+`Laravel` · `Docker` · `n8n` · `LLMs`
 
-[GitHub — JorgeAlencar](https://github.com/JorgeAlencar)
+> Most source code is private because these systems run live businesses with real customer and supplier data. Happy to walk through architecture and demos on a call.
 
 ---
 
-<p align="center"><strong>Think. Build. Automate. Evolve.</strong></p>
-<p align="center">Technology is the means. Solving real problems is the purpose.</p>
-<p align="center"><sub>JORGE ALENCAR / AUTOMATIZOU</sub></p>
+## Stack I use in production
+
+| Area | Tools |
+|---|---|
+| **Backend** | Laravel · PHP · SQL · Redis · REST APIs · Webhooks |
+| **AI engineering** | Claude Code · Hermes Agent · Claude · Google Gemini · OpenAI · RAG |
+| **Automation** | n8n · WhatsApp (uazapi) · Chatwoot |
+| **Infra** | Docker · Linux · Hetzner VPS · Cloudflare · Git |
+
+---
+
+## How I work
+
+<p align="center">
+  <img src="assets/engineering-workflow.svg" alt="Understand, Architect, Build, Validate, Scale" width="90%">
+</p>
+
+1. **Understand the operation:** sit with the person doing the work.
+2. **Ship the smallest useful version:** usually in days, not months.
+3. **Put it in production:** real users, real data.
+4. **Iterate from feedback:** Maria went through 29+ versions before it was right.
+
+---
+
+## Background
+
+- **B.Sc. in Software Engineering**
+- **Higher Technology Degree in DevOps**, in progress (expected 2027)
+- 7+ years running operations, procurement, logistics and finance in a B2B company
+- Currently studying: backend engineering in Python, infrastructure as code, CI/CD and multi-agent systems
+
+---
+
+## Let's talk
+
+Open to **international opportunities, product partnerships and B2B automation projects**, especially in procurement, compliance and operations.
+
+📍 São Paulo, Brazil · 🌍 Remote-ready
+
+<p align="center"><sub>JORGE ALENCAR · AUTOMATIZOU</sub></p>
